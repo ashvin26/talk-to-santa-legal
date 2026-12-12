@@ -40,7 +40,7 @@
 <li><strong>Email address</strong>, used to sign you in with a one-time code and to contact you about your account. If you sign in with Apple, Apple gives us an email address, which may be a private relay address. If you sign in with Google, Google gives us your email address and name.</li>
 <li><strong>Your first name</strong>, if you give it, so the app can greet you.</li>
 <li><strong>Your consent record</strong>: when you agreed and to which version of "How Santa works".</li>
-<li><strong>Video call credits and purchases</strong>: how many video calls you have, and a record of each purchase or refund (an event ID, the product and the number of calls). Apple (on iPhone) or Google Play (on Android) handles payment; we never see your card or bank details.</li>
+<li><strong>Video call credits and purchases</strong>: how many video calls you have, and a record of each purchase or refund (an event ID, the product and the number of calls). Apple (on iPhone), Google Play (on Android) or Stripe (on the website) handles payment; we never see your full card number or bank details.</li>
 </ul>
 
 <h3>About your children (entered by you)</h3>
@@ -72,7 +72,7 @@
 <p>The app keeps your sign-in session, your Kid Mode PIN, your language choice and a copy of your consent version on your phone. The PIN never leaves the device.</p>
 
 <h3>On the website</h3>
-<p>Your browser keeps your sign-in, your Kid Mode PIN (and any wrong tries at it), whether Kid Mode is on, Santa's language and a copy of your consent version in this site's local storage. Sign out clears your sign-in, your PIN and Kid Mode. Santa's language and the copy of your consent version stay in the browser until you clear this site's data. The PIN never leaves the browser.</p>
+<p>Your browser keeps your sign-in, your Kid Mode PIN (and any wrong tries at it), whether Kid Mode is on, Santa's language and a copy of your consent version in this site's local storage. Sign out clears your sign-in, your PIN and Kid Mode. Santa's language and the copy of your consent version stay in the browser until you clear this site's data. The PIN never leaves the browser. If you buy video calls on the website, Stripe's checkout may store cookies in your browser to prevent fraud.</p>
 
 <h3>What we don't collect</h3>
 <p>No call recordings, transcripts or call summaries; no memory of what was said in past calls; no camera video (the camera picture stays on your device); no photos, contacts or location; no advertising identifiers; and no third-party analytics or advertising tools other than Meta's SDK described above.</p>
@@ -97,7 +97,8 @@
 <tr><td><a href="https://www.tavus.io/privacy">Tavus</a></td><td>Runs Santa on every call: creates his live video, understands your child's speech, and writes and speaks his replies.</td><td>The profile information for the children on that call (including brothers' and sisters' first names and ages), whether each child has called before, the call language and length, and your child's voice during the call.</td></tr>
 <tr><td><a href="https://www.daily.co/legal/privacy/">Daily</a></td><td>Connects each call to your phone or browser (the call room Tavus uses).</td><td>Your child's voice and Santa's audio and video during the call.</td></tr>
 <tr><td><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></td><td>Hosts the website.</td><td>Your IP address and the pages you request.</td></tr>
-<tr><td><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></td><td>Manages in-app purchases of video calls.</td><td>Your account ID and your purchase history in the app.</td></tr>
+<tr><td><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></td><td>Manages purchases of video calls in the app and on the website, and runs the website's checkout.</td><td>Your account ID and your purchase history; for website purchases, also your email address and the billing details you enter at checkout.</td></tr>
+<tr><td><a href="https://stripe.com/privacy">Stripe</a></td><td>Processes card payments for purchases on the website.</td><td>Your payment details, email address and billing details (such as country and ZIP code) entered at checkout, and information about your browser and device that it uses to prevent fraud. We never see your full card details.</td></tr>
 <tr><td><a href="https://www.apple.com/legal/privacy/">Apple</a></td><td>The App Store, payments for in-app purchases and, if you use it, Sign in with Apple.</td><td>Your purchases and, for Sign in with Apple, your Apple account sign-in.</td></tr>
 <tr><td><a href="https://policies.google.com/privacy">Google</a></td><td>Google Play, payments for in-app purchases on Android and, if you use it, Sign in with Google.</td><td>Your purchases on Android and, for Sign in with Google, your Google account sign-in; Google gives us your email address and name.</td></tr>
 <tr><td><a href="https://www.facebook.com/privacy/policy/">Meta</a></td><td>Measures installs from our ads on Facebook and Instagram.</td><td>When the app is installed and opened, with basic device information, the IP address and an app-specific ID. Nothing about your account, your children or your calls.</td></tr>
@@ -109,7 +110,7 @@
 <ul>
 <li><strong>Account, child profiles, call details and feedback</strong>: until you delete them or delete your account. A deleted child profile is removed right away.</li>
 <li><strong>Call audio and video</strong>: not kept by us. It exists only while the call is live.</li>
-<li><strong>Purchase records</strong> (event ID, account ID, product and number of calls): kept after an account is deleted, because we need them for accounting and refunds. They contain no information about your children. Apple, Google and RevenueCat keep their own purchase records.</li>
+<li><strong>Purchase records</strong> (event ID, account ID, product and number of calls): kept after an account is deleted, because we need them for accounting and refunds. They contain no information about your children. Apple, Google, RevenueCat and Stripe keep their own purchase records.</li>
 <li><strong>Service logs</strong>: our providers keep short-lived technical logs (for example times, IDs and error messages) to run and secure their services.</li>
 </ul>
 
